@@ -1,0 +1,36 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-18 13:09:35,647 [    INFO] Validating 6 files
+2026-12-18 13:09:43,261 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-18 13:09:43,359 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-18 13:09:43,489 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-18 13:09:43,622 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-18 13:09:43,648 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-18 13:09:44,138 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-18 13:09:44,236 [    INFO] [1/6] sub-interlum-4/sub-interlum-4_ses-20190515T120000_ecephys+ophys.nwb: 2 issues
+2026-12-18 13:09:44,346 [    INFO] [2/6] sub-interlum-ctrl-2/sub-interlum-ctrl-2_ses-20190709T120000_ecephys+ophys.nwb: 2 issues
+2026-12-18 13:09:44,473 [    INFO] [3/6] sub-interlum-6/sub-interlum-6_ses-20190605T120000_ecephys.nwb: 1 issue
+2026-12-18 13:09:44,613 [    INFO] [4/6] sub-interlum-ctrl-5/sub-interlum-ctrl-5_ses-20190907T120000_ecephys+ophys.nwb: 2 issues
+2026-12-18 13:09:44,647 [    INFO] [5/6] sub-interlum-ctrl-4/sub-interlum-ctrl-4_ses-20190731T120000_ecephys+ophys.nwb: 2 issues
+2026-12-18 13:09:45,089 [    INFO] [6/6] sub-interlum-8/sub-interlum-8_ses-20190821T120000_ecephys+ophys.nwb: 2 issues
+2026-12-18 13:09:45,697 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 17
+By severity:
+  WARNING: 11
+  INFO: 6
+By validator:
+  nwbinspector: 11
+  dandi: 6
+By standard:
+  N/A: 11
+  DANDI-LAYOUT: 6
+2026-12-18 13:09:45,697 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.18-13.09.33Z-4036.log
+2026-12-18 13:09:46,253 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.18-13.09.46Z-6804.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 

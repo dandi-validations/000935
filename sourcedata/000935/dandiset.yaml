@@ -1,0 +1,136 @@
+'@context': https://raw.githubusercontent.com/dandi/schema/master/releases/0.6.6/context.json
+about:
+- identifier: https://purl.brain-bican.org/ontology/mbao/MBA_329
+  name: Primary somatosensory area, barrel field
+  schemaKey: Anatomy
+- identifier: http://purl.obolibrary.org/obo/CL_4023018
+  name: pvalb GABAergic interneuron
+  schemaKey: Anatomy
+access:
+- schemaKey: AccessRequirements
+  status: dandi:OpenAccess
+assetsSummary:
+  numberOfBytes: 0
+  numberOfFiles: 0
+  schemaKey: AssetsSummary
+citation: 'Prakash, Mansi; Murphy, Jeremy; Friedman, Nina; Pal, Akash; Bhagat, Yuvraj;
+  Shaner, Nathan C.; Lipscombe, Diane; Hochgeschwender, Ute; Moore, Christopher I.;
+  Crespo, Emmanuel L. (2026) Interluminescence:  Selective Control of Synaptically-Connected
+  Circuit Elements using bioluminescence (Version draft) [Data set]. DANDI Archive.
+  https://dandiarchive.org/dandiset/000935/draft'
+contributor:
+- awardNumber: 1 R01 NS 120832-21
+  identifier: https://ror.org/01cwqze88
+  name: National Institutes of Health (NIH)
+  roleName:
+  - dcite:Funder
+  schemaKey: Organization
+- identifier: 0000-0001-7980-413X
+  includeInCitation: true
+  name: Prakash, Mansi
+  roleName:
+  - dcite:Researcher
+  schemaKey: Person
+- identifier: 0000-0001-5595-8548
+  includeInCitation: true
+  name: Murphy, Jeremy
+  roleName:
+  - dcite:Researcher
+  schemaKey: Person
+- includeInCitation: true
+  name: Friedman, Nina
+  schemaKey: Person
+- includeInCitation: false
+  name: St Laurent, Robyn
+  schemaKey: Person
+- includeInCitation: false
+  name: Bjorefeldt, Andreas
+  schemaKey: Person
+- identifier: 0000-0002-2088-3897
+  includeInCitation: true
+  name: Pal, Akash
+  schemaKey: Person
+- includeInCitation: true
+  name: Bhagat, Yuvraj
+  schemaKey: Person
+- includeInCitation: false
+  name: Kauer, Julie A.
+  schemaKey: Person
+- identifier: 0000-0002-0148-0769
+  includeInCitation: true
+  name: Shaner, Nathan C.
+  schemaKey: Person
+- identifier: 0000-0002-7146-9119
+  includeInCitation: true
+  name: Lipscombe, Diane
+  schemaKey: Person
+- email: hochg1u@cmich.edu
+  identifier: 0000-0001-5165-6518
+  includeInCitation: true
+  name: Hochgeschwender, Ute
+  roleName:
+  - dcite:ContactPerson
+  - dcite:ProjectLeader
+  schemaKey: Person
+- email: christopher_moore@brown.edu
+  identifier: 0000-0003-4534-1602
+  includeInCitation: true
+  name: Moore, Christopher I.
+  roleName:
+  - dcite:ProjectLeader
+  - dcite:ContactPerson
+  schemaKey: Person
+- identifier: 0000-0001-5991-5991
+  includeInCitation: true
+  name: Crespo, Emmanuel L.
+  schemaKey: Person
+dateCreated: '2024-03-06T16:20:51.867802+00:00'
+description: 'This is the repository for in vivo extracellular electrophysiology testing
+  a bioluminescent-optogenetic synaptic element. In this experiment (see doi: 10.1038/s42003-021-02981-7),
+  extracellular electrophysiology data and 1-photon bioluminescent imaging data were
+  recorded from six PV-Cre mice under isoflurane anesthesia. There are two groups
+  (Opsin(+) and Opsin(-), see session description and doi: 10.1038/s42003-021-02981-7
+  for details) of 3 animals each. For all animals a baseline of ~3 minutes of data
+  was recorded, after which the bioluminescent luciferin Coelenterazine was infused
+  into a saline well over an open craniotomy exposing barrel cortex. Time Intervals
+  in the data set designate the start and stop times of Coelenterazine infusion in
+  seconds.'
+ethicsApproval:
+- contactPoint:
+    email: IACUC@brown.edu
+    schemaKey: ContactPoint
+    url: https://www.brown.edu/research/conducting-research-brown/research-compliance-irb-iacuc-coi-export-control-research-data-management-and-data-use-agreements/institutional-animal-care-and-use-committee-iacuc
+  identifier: 20-09-0003
+  schemaKey: EthicsApproval
+id: DANDI:000935/draft
+identifier: DANDI:000935
+keywords:
+- Bioluminescence
+- Luminopsins
+- Parvalbumin
+- gamma rhythms
+license:
+- spdx:CC-BY-4.0
+manifestLocation:
+- https://api.dandiarchive.org/api/dandisets/000935/versions/draft/assets/
+name: 'Interluminescence:  Selective Control of Synaptically-Connected Circuit Elements
+  using bioluminescence'
+protocol:
+- https://doi.org/10.1038/s42003-021-02981-7
+relatedResource:
+- identifier: doi:10.1038/s42003-021-02981-7
+  name: Selective control of synaptically-connected circuit elements by all-optical
+    synapses
+  relation: dcite:IsDescribedBy
+  repository: Communications Biology
+  resourceType: dcite:JournalArticle
+  schemaKey: Resource
+  url: https://doi.org/10.1038/s42003-021-02981-7
+repository: https://dandiarchive.org
+schemaKey: Dandiset
+schemaVersion: 0.6.6
+studyTarget:
+- Test the efficacy of a bioluminescent-optogenetic synaptic construct in vivo
+url: https://dandiarchive.org/dandiset/000935/draft
+version: draft
+wasGeneratedBy: []
